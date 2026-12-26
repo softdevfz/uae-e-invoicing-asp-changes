@@ -46,6 +46,7 @@ The same data is in [`asp-additions.csv`](asp-additions.csv).
 Some persons and transactions are excluded, and sales to consumers have their own treatment. Check your case:
 
 - [E-invoicing dates for your business](https://tax.brainy.ae/e-invoicing-deadline/)
+- [UAE tax deadlines 2027](https://tax.brainy.ae/uae-tax-deadlines-2027/): the main VAT, Corporate Tax and e-invoicing dates in one list, with who each one applies to and its official source
 - [What an ASP is and what it costs, including the 100 free services a year](https://tax.brainy.ae/e-invoicing-deadline/asp-100/)
 - [Check your invoice template](https://tax.brainy.ae/e-invoicing-deadline/invoice-template-check/)
 - [Estimate the fine for a late ASP appointment](https://tax.brainy.ae/e-invoicing-deadline/penalty-calculator/)
